@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-<title>Portfolio — Votre Nom | Développeur Web & Mobile</title>
-<meta name="description" content="Portfolio de développeur web et mobile : présentation, CV, projets, services et contact.">
+<title>DevTeam — Portfolio d'équipe & Services de développement</title>
+<meta name="description" content="Portfolio d'équipe : développeurs web, mobile, API et gestion de projet. Découvrez nos services, projets et les CV de chaque membre.">
 <style>
 /* ============================================================
    VARIABLES & RESET
@@ -29,10 +29,7 @@
 
 *{margin:0;padding:0;box-sizing:border-box}
 
-html{
-  scroll-behavior:smooth;
-  scroll-padding-top:85px;
-}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
 
 body{
   font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',sans-serif;
@@ -43,7 +40,6 @@ body{
   -webkit-font-smoothing:antialiased;
 }
 
-/* Fond décoratif global */
 body::before{
   content:'';
   position:fixed;
@@ -58,18 +54,12 @@ body::before{
 img{max-width:100%;display:block}
 a{text-decoration:none;color:inherit}
 ul{list-style:none}
-button,input,textarea{font-family:inherit;font-size:inherit;outline:none}
+button,input,textarea,select{font-family:inherit;font-size:inherit;outline:none}
 
 /* ============================================================
    UTILITAIRES
    ============================================================ */
-.container{
-  width:100%;
-  max-width:1160px;
-  margin:0 auto;
-  padding:0 24px;
-}
-
+.container{width:100%;max-width:1160px;margin:0 auto;padding:0 24px}
 section{padding:105px 0;position:relative}
 
 .gradient-text{
@@ -80,11 +70,7 @@ section{padding:105px 0;position:relative}
   color:transparent;
 }
 
-.section-head{
-  text-align:center;
-  max-width:680px;
-  margin:0 auto 60px;
-}
+.section-head{text-align:center;max-width:680px;margin:0 auto 60px}
 
 .section-label{
   display:inline-block;
@@ -131,10 +117,7 @@ section{padding:105px 0;position:relative}
   color:#fff;
   box-shadow:0 10px 30px rgba(108,92,231,.35);
 }
-.btn-primary:hover{
-  transform:translateY(-3px);
-  box-shadow:0 16px 40px rgba(108,92,231,.5);
-}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(108,92,231,.5)}
 
 .btn-ghost{
   background:rgba(255,255,255,.04);
@@ -147,12 +130,8 @@ section{padding:105px 0;position:relative}
   transform:translateY(-3px);
 }
 
-/* Animation d'apparition au scroll */
-.reveal{
-  opacity:0;
-  transform:translateY(38px);
-  transition:opacity .8s ease,transform .8s cubic-bezier(.4,0,.2,1);
-}
+/* Reveal */
+.reveal{opacity:0;transform:translateY(38px);transition:opacity .8s ease,transform .8s cubic-bezier(.4,0,.2,1)}
 .reveal.visible{opacity:1;transform:translateY(0)}
 .reveal.d1{transition-delay:.1s}
 .reveal.d2{transition-delay:.2s}
@@ -169,7 +148,6 @@ header{
   transition:var(--trans);
   padding:18px 0;
 }
-
 header.scrolled{
   padding:10px 0;
   background:rgba(10,14,23,.82);
@@ -178,11 +156,7 @@ header.scrolled{
   border-bottom:1px solid var(--border);
 }
 
-.nav{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-}
+.nav{display:flex;align-items:center;justify-content:space-between}
 
 .logo{
   font-size:1.28rem;
@@ -192,7 +166,6 @@ header.scrolled{
   align-items:center;
   gap:10px;
 }
-
 .logo-mark{
   width:36px;height:36px;
   border-radius:11px;
@@ -205,12 +178,7 @@ header.scrolled{
   box-shadow:0 6px 18px rgba(108,92,231,.45);
 }
 
-.nav-links{
-  display:flex;
-  align-items:center;
-  gap:6px;
-}
-
+.nav-links{display:flex;align-items:center;gap:6px}
 .nav-links a{
   padding:9px 15px;
   border-radius:100px;
@@ -221,10 +189,7 @@ header.scrolled{
   position:relative;
 }
 .nav-links a:hover{color:var(--text);background:rgba(255,255,255,.05)}
-.nav-links a.active{
-  color:var(--text);
-  background:rgba(108,92,231,.16);
-}
+.nav-links a.active{color:var(--text);background:rgba(108,92,231,.16)}
 
 .nav-cta{
   margin-left:10px;
@@ -236,7 +201,6 @@ header.scrolled{
 }
 .nav-cta:hover{transform:translateY(-2px)}
 
-/* Burger */
 .burger{
   display:none;
   flex-direction:column;
@@ -247,19 +211,13 @@ header.scrolled{
   padding:8px;
   z-index:1100;
 }
-.burger span{
-  display:block;
-  width:25px;height:2.5px;
-  border-radius:3px;
-  background:var(--text);
-  transition:var(--trans);
-}
+.burger span{display:block;width:25px;height:2.5px;border-radius:3px;background:var(--text);transition:var(--trans)}
 .burger.open span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
 .burger.open span:nth-child(2){opacity:0;transform:scaleX(0)}
 .burger.open span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
 
 /* ============================================================
-   1. ACCUEIL
+   1. HERO
    ============================================================ */
 #accueil{
   min-height:100vh;
@@ -344,7 +302,6 @@ header.scrolled{
   padding-top:30px;
   border-top:1px solid var(--border);
 }
-
 .stat-num{
   font-size:1.9rem;
   font-weight:800;
@@ -362,13 +319,7 @@ header.scrolled{
   margin-top:6px;
 }
 
-/* Visuel hero */
-.hero-visual{
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  position:relative;
-}
+.hero-visual{display:flex;justify-content:center;align-items:center;position:relative}
 
 .hero-orb{
   width:340px;height:340px;
@@ -379,7 +330,6 @@ header.scrolled{
   position:absolute;
   animation:float 8s ease-in-out infinite;
 }
-
 @keyframes float{
   0%,100%{transform:translate(0,0) scale(1)}
   50%{transform:translate(14px,-22px) scale(1.08)}
@@ -409,12 +359,7 @@ header.scrolled{
 .code-top i:nth-child(1){background:#ff5f57}
 .code-top i:nth-child(2){background:#febc2e}
 .code-top i:nth-child(3){background:#28c840}
-.code-top span{
-  margin-left:auto;
-  font-size:.72rem;
-  color:var(--muted);
-  font-family:ui-monospace,monospace;
-}
+.code-top span{margin-left:auto;font-size:.72rem;color:var(--muted);font-family:ui-monospace,monospace}
 
 .code-body{
   padding:22px;
@@ -431,10 +376,116 @@ header.scrolled{
 .code-body .n{color:#f78c6c}
 
 /* ============================================================
-   2. PRÉSENTATION + CV
+   2. ÉQUIPE (NOUVEAU)
    ============================================================ */
-#presentation{background:var(--bg-2)}
+#equipe{background:var(--bg-2)}
 
+.team-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(320px,1fr));
+  gap:26px;
+}
+
+.team-card{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  padding:30px 26px;
+  display:flex;
+  flex-direction:column;
+  transition:var(--trans);
+  position:relative;
+  overflow:hidden;
+}
+.team-card::before{
+  content:'';
+  position:absolute;
+  top:0;left:0;right:0;
+  height:3px;
+  background:var(--grad);
+  transform:scaleX(0);
+  transform-origin:left;
+  transition:transform .45s cubic-bezier(.4,0,.2,1);
+}
+.team-card:hover::before{transform:scaleX(1)}
+.team-card:hover{
+  transform:translateY(-8px);
+  background:var(--card-hover);
+  border-color:rgba(108,92,231,.4);
+  box-shadow:0 22px 50px rgba(0,0,0,.45);
+}
+
+.team-head{
+  display:flex;
+  align-items:center;
+  gap:16px;
+  margin-bottom:18px;
+}
+
+.team-avatar{
+  width:66px;height:66px;
+  border-radius:16px;
+  display:grid;
+  place-items:center;
+  font-size:1.3rem;
+  font-weight:900;
+  color:#fff;
+  flex-shrink:0;
+  letter-spacing:-.02em;
+  box-shadow:0 8px 22px rgba(0,0,0,.35);
+}
+.av-1{background:linear-gradient(135deg,#6c5ce7,#a29bfe)}
+.av-2{background:linear-gradient(135deg,#00b4d8,#0077b6)}
+.av-3{background:linear-gradient(135deg,#ff6b9d,#c44569)}
+.av-4{background:linear-gradient(135deg,#f0932b,#e17055)}
+.av-5{background:linear-gradient(135deg,#00b894,#009975)}
+
+.team-head h3{
+  font-size:1.08rem;
+  font-weight:700;
+  letter-spacing:-.01em;
+  line-height:1.3;
+}
+.team-role{
+  display:block;
+  font-size:.82rem;
+  font-weight:600;
+  color:var(--accent-2);
+  margin-top:4px;
+}
+
+.team-bio{
+  color:var(--muted);
+  font-size:.9rem;
+  line-height:1.65;
+  margin-bottom:18px;
+}
+
+.team-skills{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:22px}
+
+.team-actions{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin-top:auto;
+  padding-top:20px;
+  border-top:1px solid var(--border);
+}
+.team-actions .btn{
+  flex:1;
+  padding:11px 18px;
+  font-size:.83rem;
+  gap:7px;
+}
+.team-actions .social{
+  width:42px;height:42px;
+  border-radius:12px;
+  font-size:.95rem;
+}
+
+/* ============================================================
+   3. À PROPOS / APPROCHE
+   ============================================================ */
 .about-grid{
   display:grid;
   grid-template-columns:.85fr 1.15fr;
@@ -453,28 +504,21 @@ header.scrolled{
   place-items:center;
   box-shadow:var(--shadow);
 }
-
 .about-photo::after{
   content:'';
   position:absolute;
   inset:0;
   background:linear-gradient(180deg,transparent 45%,rgba(10,14,23,.85));
 }
-
 .about-initials{
-  font-size:6rem;
+  font-size:5.2rem;
   font-weight:900;
   color:rgba(255,255,255,.9);
   letter-spacing:-.05em;
   text-shadow:0 8px 30px rgba(0,0,0,.4);
 }
-
-.about-photo-tag{
-  position:absolute;
-  bottom:22px;left:22px;right:22px;
-  z-index:2;
-}
-.about-photo-tag strong{display:block;font-size:1.15rem;font-weight:700}
+.about-photo-tag{position:absolute;bottom:22px;left:22px;right:22px;z-index:2}
+.about-photo-tag strong{display:block;font-size:1.1rem;font-weight:700}
 .about-photo-tag span{font-size:.85rem;color:var(--muted)}
 
 .about-text h3{
@@ -483,7 +527,6 @@ header.scrolled{
   margin-bottom:18px;
   letter-spacing:-.02em;
 }
-
 .about-text p{color:var(--muted);margin-bottom:16px}
 .about-text strong{color:var(--text);font-weight:600}
 
@@ -493,7 +536,6 @@ header.scrolled{
   gap:14px;
   margin:28px 0 34px;
 }
-
 .info-item{
   padding:14px 16px;
   border-radius:12px;
@@ -512,7 +554,6 @@ header.scrolled{
 }
 .info-item span{font-size:.92rem;font-weight:600}
 
-/* Compétences */
 .skills-title{
   font-size:1.05rem;
   font-weight:700;
@@ -537,13 +578,7 @@ header.scrolled{
   font-weight:500;
 }
 .skill-head span:last-child{color:var(--accent-2);font-weight:700}
-
-.skill-bar{
-  height:7px;
-  border-radius:100px;
-  background:rgba(255,255,255,.07);
-  overflow:hidden;
-}
+.skill-bar{height:7px;border-radius:100px;background:rgba(255,255,255,.07);overflow:hidden}
 .skill-fill{
   height:100%;
   width:0;
@@ -555,7 +590,7 @@ header.scrolled{
 .about-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
 
 /* ============================================================
-   3. PROJETS
+   4. PROJETS
    ============================================================ */
 .filters{
   display:flex;
@@ -564,7 +599,6 @@ header.scrolled{
   gap:10px;
   margin-bottom:46px;
 }
-
 .filter-btn{
   padding:10px 24px;
   border-radius:100px;
@@ -606,7 +640,6 @@ header.scrolled{
   box-shadow:0 22px 50px rgba(0,0,0,.5);
 }
 .project-card.hide{display:none}
-
 @keyframes fadeIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 
 .project-thumb{
@@ -631,7 +664,6 @@ header.scrolled{
 .p6{background:linear-gradient(135deg,#8e44ad,#5f27cd)}
 
 .project-body{padding:24px;flex:1;display:flex;flex-direction:column}
-
 .project-cat{
   font-size:.72rem;
   font-weight:700;
@@ -640,20 +672,8 @@ header.scrolled{
   color:var(--accent-2);
   margin-bottom:10px;
 }
-
-.project-body h3{
-  font-size:1.15rem;
-  font-weight:700;
-  margin-bottom:10px;
-  letter-spacing:-.01em;
-}
-
-.project-body p{
-  color:var(--muted);
-  font-size:.9rem;
-  flex:1;
-  margin-bottom:18px;
-}
+.project-body h3{font-size:1.15rem;font-weight:700;margin-bottom:10px;letter-spacing:-.01em}
+.project-body p{color:var(--muted);font-size:.9rem;flex:1;margin-bottom:18px}
 
 .tags{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:20px}
 .tag{
@@ -679,7 +699,7 @@ header.scrolled{
 .project-link:hover{gap:13px}
 
 /* ============================================================
-   4. SERVICES
+   5. SERVICES
    ============================================================ */
 #services{background:var(--bg-2)}
 
@@ -698,7 +718,6 @@ header.scrolled{
   transition:var(--trans);
   overflow:hidden;
 }
-
 .service-card::before{
   content:'';
   position:absolute;
@@ -710,7 +729,6 @@ header.scrolled{
   transition:transform .45s cubic-bezier(.4,0,.2,1);
 }
 .service-card:hover::before{transform:scaleX(1)}
-
 .service-card:hover{
   transform:translateY(-8px);
   background:var(--card-hover);
@@ -731,13 +749,7 @@ header.scrolled{
 }
 .service-card:hover .service-icon{transform:scale(1.08) rotate(-6deg)}
 
-.service-card h3{
-  font-size:1.18rem;
-  font-weight:700;
-  margin-bottom:12px;
-  letter-spacing:-.01em;
-}
-
+.service-card h3{font-size:1.18rem;font-weight:700;margin-bottom:12px;letter-spacing:-.01em}
 .service-card p{color:var(--muted);font-size:.92rem;margin-bottom:20px}
 
 .service-list{display:flex;flex-direction:column;gap:9px}
@@ -768,12 +780,7 @@ header.scrolled{
   align-items:start;
 }
 
-.contact-info h3{
-  font-size:1.6rem;
-  font-weight:800;
-  margin-bottom:16px;
-  letter-spacing:-.02em;
-}
+.contact-info h3{font-size:1.6rem;font-weight:800;margin-bottom:16px;letter-spacing:-.02em}
 .contact-info > p{color:var(--muted);margin-bottom:34px}
 
 .contact-items{display:flex;flex-direction:column;gap:16px;margin-bottom:34px}
@@ -833,7 +840,6 @@ header.scrolled{
   box-shadow:0 12px 26px rgba(108,92,231,.4);
 }
 
-/* Formulaire */
 .form-card{
   padding:38px 34px;
   border-radius:var(--radius);
@@ -842,11 +848,7 @@ header.scrolled{
   box-shadow:var(--shadow);
 }
 
-.form-row{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:18px;
-}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 
 .field{margin-bottom:20px}
 .field label{
@@ -917,7 +919,6 @@ footer{
 }
 .footer-inner a:hover{color:var(--accent-2)}
 
-/* Bouton retour en haut */
 .to-top{
   position:fixed;
   right:26px;
@@ -986,10 +987,10 @@ footer{
   .stat-num{font-size:1.55rem}
 
   .form-row{grid-template-columns:1fr}
-
   .form-card{padding:28px 22px}
 
   .projects-grid{grid-template-columns:1fr}
+  .team-grid{grid-template-columns:1fr}
 
   .to-top{right:16px;bottom:16px;width:44px;height:44px}
 }
@@ -998,6 +999,8 @@ footer{
   .container{padding:0 18px}
   .hero-actions .btn{width:100%}
   .hero-stats{justify-content:space-between;width:100%}
+  .team-actions{flex-wrap:wrap}
+  .team-actions .btn{flex:1 1 100%}
 }
 </style>
 </head>
@@ -1010,16 +1013,16 @@ footer{
 <header id="header">
   <div class="container nav">
     <a href="#accueil" class="logo">
-      <span class="logo-mark">T</span>
-      <span>TOURE<span class="gradient-text"> Dibonan Yann Salomon</span></span>
+      <span class="logo-mark">D</span>
+      <span>Dev<span class="gradient-text">Team</span></span>
     </a>
 
     <nav class="nav-links" id="navLinks">
       <a href="#accueil" class="active">Accueil</a>
-      <a href="#presentation">Présentation</a>
+      <a href="#equipe">L'équipe</a>
       <a href="#projets">Projets</a>
       <a href="#services">Services</a>
-      <a href="#contact" class="nav-cta">Me contacter</a>
+      <a href="#contact" class="nav-cta">Nous contacter</a>
     </nav>
 
     <button class="burger" id="burger" aria-label="Menu">
@@ -1038,48 +1041,50 @@ footer{
     <div class="hero-content">
       <div class="hero-badge reveal">
         <span class="dot-live"></span>
-        Disponible pour de nouveaux projets
+        Notre équipe est disponible pour de nouveaux projets
       </div>
+
       @php
-        $salutation = Carbon\Carbon::now()->format('H:i') <= "12:00" ? "Bonjour" : (Carbon\Carbon::now()->format('H:i') <= "18:00" ? "Bon après-midi" : "Bonsoir")
+        $salutation = \Carbon\Carbon::now()->format('H:i') <= "12:00"
+          ? "Bonjour"
+          : (\Carbon\Carbon::now()->format('H:i') <= "18:00" ? "Bon après-midi" : "Bonsoir");
       @endphp
+
       <h1 class="hero-title reveal d1">
-        {{ $salutation }}, je suis<br>
-        <span class="gradient-text">TOURE Salomon</span>
+        {{ $salutation }}, nous sommes<br>
+        <span class="gradient-text">DevTeam</span>
       </h1>
 
       <p class="hero-sub reveal d2">
-        Je suis <span class="typed" id="typed"></span>
+        Nous sommes <span class="typed" id="typed"></span>
       </p>
 
       <p class="hero-desc reveal d3">
-        Je conçois et développe des expériences digitales performantes et sur mesure :
-        sites web, applications mobiles et solutions métier. Du prototype à la mise en
-        production, je vous accompagne à chaque étape de votre projet.
+        Nous concevons, développons et gérons vos projets numériques de bout en bout :
+        sites web, applications mobiles, API REST et solutions métier. De l'idée
+        à la mise en production, notre équipe vous accompagne à chaque étape.
       </p>
 
       <div class="hero-actions reveal d3">
         <a href="#projets" class="btn btn-primary">
-          Voir mes projets
+          Voir nos projets
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </a>
-        <a href="#contact" class="btn btn-ghost">
-          Demander un devis
-        </a>
+        <a href="#contact" class="btn btn-ghost">Demander un devis</a>
       </div>
 
       <div class="hero-stats reveal d4">
         <div>
-          <div class="stat-num">Backend</div>
-          <div class="stat-label">Orientation principale</div>
+          <div class="stat-num"><span data-count="5" data-suffix="+">0</span></div>
+          <div class="stat-label">Développeurs</div>
         </div>
         <div>
-          <div class="stat-num">Laravel</div>
-          <div class="stat-label">Framework principal</div>
+          <div class="stat-num"><span data-count="20" data-suffix="+">0</span></div>
+          <div class="stat-label">Projets livrés</div>
         </div>
         <div>
-          <div class="stat-num">Flutter</div>
-          <div class="stat-label">Développement Mobile</div>
+          <div class="stat-num"><span data-count="3">0</span></div>
+          <div class="stat-label">Pôles d'expertise</div>
         </div>
       </div>
     </div>
@@ -1089,24 +1094,25 @@ footer{
       <div class="code-card">
         <div class="code-top">
           <i></i><i></i><i></i>
-          <span>portfolio.js</span>
+          <span>team.js</span>
         </div>
         <div class="code-body">
-
 <pre style="margin:0;font:inherit">
-  <span class="c">// À propos de moi</span>
-  <span class="k">const</span> <span class="n">dev</span> = {
-    <span class="f">nom</span>: <span class="s">"TOURE Salomon"</span>,
-    <span class="f">rôle</span>: <span class="s">"Backend Developer"</span>,
+  <span class="c">// À propos de notre équipe</span>
+  <span class="k">const</span> <span class="n">team</span> = {
+    <span class="f">nom</span>: <span class="s">"DevTeam"</span>,
+    <span class="f">pôles</span>: [
+      <span class="s">"Backend"</span>, <span class="s">"Mobile"</span>,
+      <span class="s">"Gestion de projet"</span>
+    ],
     <span class="f">stack</span>: [
       <span class="s">"PHP"</span>, <span class="s">"Laravel"</span>,
       <span class="s">"MySQL"</span>, <span class="s">"Flutter"</span>
     ],
-    <span class="f">passion</span>: <span class="s">"concevoir ✨"</span>,
+    <span class="f">membres</span>: <span class="k">5</span>,
     <span class="f">dispo</span>: <span class="k">true</span>
   };
 </pre>
-
         </div>
       </div>
     </div>
@@ -1116,100 +1122,229 @@ footer{
 
 
 <!-- ============================================================
-     2. MA PRÉSENTATION + MON CV
+     2. L'ÉQUIPE — CV par membre
+     ============================================================ -->
+<section id="equipe">
+  <div class="container">
+
+    <div class="section-head reveal">
+      <span class="section-label">L'équipe</span>
+      <h2>Les esprits derrière <span class="gradient-text">vos projets</span></h2>
+      <p>Chaque développeur a son CV disponible. Découvrez nos profils et téléchargez-les.</p>
+    </div>
+
+    <div class="team-grid">
+
+      <!-- Membre 1 : TOURE Salomon -->
+      <article class="team-card reveal">
+        <div class="team-head">
+          <div class="team-avatar av-1">TS</div>
+          <div>
+            <h3>TOURE Dibonan Yan Salomon</h3>
+            <span class="team-role">Développeur Backend Laravel</span>
+          </div>
+        </div>
+        <p class="team-bio">
+          Développeur backend orienté Laravel, passionné par les API REST,
+          la modélisation de données et les architectures propres.
+        </p>
+        <div class="team-skills tags">
+          <span class="tag">Laravel</span>
+          <span class="tag">PHP</span>
+          <span class="tag">MySQL</span>
+          <span class="tag">API REST</span>
+          <span class="tag">Flutter</span>
+        </div>
+        <div class="team-actions">
+          <a href="cv/toure-salomon.pdf" download class="btn btn-primary">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+            CV
+          </a>
+          <a href="https://github.com/toureyann435-svg" target="_blank" rel="noopener" class="social" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://linkedin.com/" target="_blank" rel="noopener" class="social" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+        </div>
+      </article>
+
+      <!-- Membre 2 -->
+      <article class="team-card reveal d1">
+        <div class="team-head">
+          <div class="team-avatar av-2">KM</div>
+          <div>
+            <h3>Kouassi Marc</h3>
+            <span class="team-role">Développeur Full-Stack</span>
+          </div>
+        </div>
+        <p class="team-bio">
+          À l'aise du back au front, il conçoit des interfaces réactives
+          et des API solides avec une attention particulière à la performance.
+        </p>
+        <div class="team-skills tags">
+          <span class="tag">Laravel</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Bootstrap</span>
+          <span class="tag">API REST</span>
+        </div>
+        <div class="team-actions">
+          <a href="cv/kouassi-marc.pdf" download class="btn btn-primary">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+            CV
+          </a>
+          <a href="#" target="_blank" rel="noopener" class="social" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="#" target="_blank" rel="noopener" class="social" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+        </div>
+      </article>
+
+      <!-- Membre 3 -->
+      <article class="team-card reveal d2">
+        <div class="team-head">
+          <div class="team-avatar av-3">SB</div>
+          <div>
+            <h3>Sarah Bamba</h3>
+            <span class="team-role">Développeuse Mobile Flutter</span>
+          </div>
+        </div>
+        <p class="team-bio">
+          Spécialiste Flutter, elle transforme les maquettes en applications
+          mobiles fluides, intuitives et prêtes pour la publication.
+        </p>
+        <div class="team-skills tags">
+          <span class="tag">Flutter</span>
+          <span class="tag">Dart</span>
+          <span class="tag">API REST</span>
+          <span class="tag">UI Mobile</span>
+        </div>
+        <div class="team-actions">
+          <a href="cv/sarah-bamba.pdf" download class="btn btn-primary">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+            CV
+          </a>
+          <a href="#" target="_blank" rel="noopener" class="social" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="#" target="_blank" rel="noopener" class="social" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+        </div>
+      </article>
+
+      <!-- Membre 4 -->
+      <article class="team-card reveal d3">
+        <div class="team-head">
+          <div class="team-avatar av-4">AD</div>
+          <div>
+            <h3>Aïcha Doumbia</h3>
+            <span class="team-role">Cheffe de projet &amp; Business Analyst</span>
+          </div>
+        </div>
+        <p class="team-bio">
+          Elle pilote les projets de A à Z : cadrage, planification,
+          communication client et suivi jusqu'à la livraison finale.
+        </p>
+        <div class="team-skills tags">
+          <span class="tag">Gestion de projet</span>
+          <span class="tag">Agile</span>
+          <span class="tag">MERISE</span>
+          <span class="tag">Cahier des charges</span>
+        </div>
+        <div class="team-actions">
+          <a href="cv/aicha-doumbia.pdf" download class="btn btn-primary">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+            CV
+          </a>
+          <a href="#" target="_blank" rel="noopener" class="social" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="#" target="_blank" rel="noopener" class="social" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     3. À PROPOS / NOTRE APPROCHE
      ============================================================ -->
 <section id="presentation">
   <div class="container">
 
     <div class="section-head reveal">
       <span class="section-label">À propos</span>
-      <h2>Ma présentation <span class="gradient-text">&amp; mon CV</span></h2>
-      <p>Quelques mots sur mon parcours, mes compétences et ma façon de travailler.</p>
+      <h2>Notre équipe <span class="gradient-text">&amp; notre approche</span></h2>
+      <p>Quelques mots sur notre collectif, nos méthodes et notre façon de travailler.</p>
     </div>
 
     <div class="about-grid">
 
-      <!-- Photo / avatar -->
       <div class="about-photo reveal">
-        <div class="about-initials">TS</div>
+        <div class="about-initials">DT</div>
         <div class="about-photo-tag">
-          <strong>TOURE Dibonan Yan Salomon</strong>
-          <span>Développeur Backend</span>
+          <strong>DevTeam</strong>
+          <span>Équipe de développement &amp; gestion de projets</span>
         </div>
       </div>
 
-      <!-- Texte -->
       <div class="about-text">
 
-        <h3 class="reveal">Développeur passionné, orienté résultats</h3>
+        <h3 class="reveal">Une équipe pluridisciplinaire, orientée résultats</h3>
 
         <p class="reveal d1">
-          Depuis plus de <strong>5 ans</strong>, je transforme des idées en produits digitaux
-          fiables et élégants. J'intervients sur toute la chaîne : de la conception de
-          l'interface jusqu'à l'architecture back-end et le déploiement.
+          Nous sommes une équipe de <strong>développeurs et de gestionnaires de projet</strong>
+          réunis autour d'une même conviction : un bon produit naît d'une bonne
+          communication et d'une exécution rigoureuse.
         </p>
 
         <p class="reveal d1">
-          Mon approche est simple : <strong>comprendre votre besoin</strong>, proposer une
-          solution claire, livrer dans les délais et rester disponible après la mise en
-          ligne. Chaque projet est unique, chaque ligne de code aussi.
+          Notre approche : <strong>écouter votre besoin</strong>, cadrer le projet,
+          développer proprement, livrer dans les délais et rester disponibles après
+          la mise en ligne. Chaque projet est piloté de bout en bout par un référent.
         </p>
 
         <div class="about-info reveal d2">
           <div class="info-item"><small>Localisation</small><span>Abidjan, CI</span></div>
-          <div class="info-item"><small>Formation</small><span>Licence informatique</span></div>
-          <div class="info-item"><small>Spécialité</small><span>DAWN</span></div>
-          <div class="info-item"><small>Orientation</small><span>Développement Backend</span></div>
+          <div class="info-item"><small>Pôles</small><span>Backend · Mobile · Gestion</span></div>
+          <div class="info-item"><small>Méthode</small><span>Agile · Suivi dédié</span></div>
+          <div class="info-item"><small>Disponibilité</small><span>Projets &amp; missions</span></div>
         </div>
 
-        <h4 class="skills-title reveal d2">Compétences techniques</h4>
+        <h4 class="skills-title reveal d2">Nos compétences collectives</h4>
 
         <div class="reveal d2">
           <div class="skill">
-            <div class="skill-head"><span>PHP / Laravel</span><span>Backend</span></div>
+            <div class="skill-head"><span>Backend (PHP / Laravel)</span><span>80%</span></div>
             <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
           </div>
           <div class="skill">
-            <div class="skill-head"><span>MySQL</span><span>BDD</span></div>
-            <div class="skill-bar"><div class="skill-fill" data-width="60"></div></div>
+            <div class="skill-head"><span>Bases de données (MySQL / MERISE)</span><span>75%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
           </div>
           <div class="skill">
-            <div class="skill-head"><span>API REST / Laravel Sanctum</span><span>Backend</span></div>
+            <div class="skill-head"><span>Gestion de projet</span><span>70%</span></div>
             <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
           </div>
           <div class="skill">
-            <div class="skill-head"><span>FLutter / Dart</span><span>Mobile</span></div>
-            <div class="skill-bar"><div class="skill-fill" data-width="45"></div></div>
-          </div>
-          <div class="skill">
-            <div class="skill-head"><span>HTML / CSS / JavaScript</span><span>Frontend</span></div>
+            <div class="skill-head"><span>Frontend (HTML / CSS / JS)</span><span>65%</span></div>
             <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
           </div>
-  <div class="skill">
-    <div class="skill-head">
-      <span>Git / GitHub</span>
-      <span>Versionnement</span>
-    </div>
-    <div class="skill-bar">
-      <div class="skill-fill" data-width="60"></div>
-    </div>
-  </div>
-    <div class="skill">
-    <div class="skill-head">
-      <span>MERISE / Modélisation de données</span>
-      <span>Conception</span>
-    </div>
-    <div class="skill-bar">
-      <div class="skill-fill" data-width="60"></div>
-    </div>
-  </div>
+          <div class="skill">
+            <div class="skill-head"><span>Mobile (Flutter / Dart)</span><span>60%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="60"></div></div>
+          </div>
         </div>
 
         <div class="about-actions reveal d3">
-          <a href="cv.pdf" download class="btn btn-primary">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
-            Télécharger mon CV
-          </a>
+          <a href="#equipe" class="btn btn-primary">Rencontrer l'équipe →</a>
           <a href="#contact" class="btn btn-ghost">Discutons de votre projet</a>
         </div>
 
@@ -1220,131 +1355,143 @@ footer{
 
 
 <!-- ============================================================
-     3. MES PROJETS RÉALISÉS
+     4. PROJETS
      ============================================================ -->
 <section id="projets">
   <div class="container">
 
     <div class="section-head reveal">
       <span class="section-label">Portfolio</span>
-      <h2>Mes projets <span class="gradient-text">réalisés</span></h2>
-      <p>Une sélection de réalisations récentes, du site vitrine à l'application mobile.</p>
+      <h2>Nos projets <span class="gradient-text">réalisés</span></h2>
+      <p>Une sélection de réalisations récentes menées par l'équipe.</p>
     </div>
 
     <div class="filters reveal">
       <button class="filter-btn active" data-filter="all">Tous</button>
       <button class="filter-btn" data-filter="web">Web</button>
       <button class="filter-btn" data-filter="mobile">Mobile</button>
+      <button class="filter-btn" data-filter="gestion">Gestion de projet</button>
     </div>
 
+    <div class="projects-grid" id="projectsGrid">
 
-<div class="projects-grid" id="projectsGrid">
+      <!-- HomeAccess -->
+      <article class="project-card reveal" data-cat="mobile web">
+        <div class="project-thumb p1">🏠</div>
+        <div class="project-body">
+          <div class="project-cat">Application Web &amp; Mobile</div>
+          <h3>HomeAccess – Système de pointage familial</h3>
+          <p>
+            Système de pointage familial permettant de suivre les entrées
+            et sorties des enfants à l'aide de QR Codes. API Laravel et
+            application mobile Flutter.
+          </p>
+          <div class="tags">
+            <span class="tag">Laravel</span>
+            <span class="tag">Flutter</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">API REST</span>
+            <span class="tag">Sanctum</span>
+          </div>
+        </div>
+      </article>
 
-  <!-- Projet HomeAccess -->
-  <article class="project-card reveal" data-cat="mobile web">
-    <div class="project-thumb p1">🏠</div>
-    <div class="project-body">
-      <div class="project-cat">Application Web & Mobile</div>
-      <h3>HomeAccess – Système de pointage familial</h3>
-      <p>
-        Conception d'un système de pointage familial permettant
-        de suivre les entrées et sorties des enfants à l'aide
-        de QR Codes. Développement d'une API Laravel et d'une
-        application mobile Flutter.
-      </p>
-      <div class="tags">
-        <span class="tag">Laravel</span>
-        <span class="tag">Flutter</span>
-        <span class="tag">MySQL</span>
-        <span class="tag">API REST</span>
-        <span class="tag">Sanctum</span>
-      </div>
+      <!-- MarketPro -->
+      <article class="project-card reveal d1" data-cat="web">
+        <div class="project-thumb p4">🛍️</div>
+        <div class="project-body">
+          <div class="project-cat">Application Web</div>
+          <h3>MarketPro – Plateforme E-commerce</h3>
+          <p>
+            Plateforme e-commerce multi-vendeurs : gestion des boutiques,
+            abonnements, rôles utilisateurs et administration.
+          </p>
+          <div class="tags">
+            <span class="tag">Laravel</span>
+            <span class="tag">PHP</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">Bootstrap</span>
+          </div>
+          <a href="https://github.com/toureyann435-svg/MarketPro" class="project-link">Voir le projet →</a>
+        </div>
+      </article>
+
+      <!-- App Chat -->
+      <article class="project-card reveal d2" data-cat="web">
+        <div class="project-thumb p2">💬</div>
+        <div class="project-body">
+          <div class="project-cat">Application Web</div>
+          <h3>App Chat API – Messagerie</h3>
+          <p>
+            Application de messagerie avec gestion des conversations,
+            messages, contacts et indicateurs de lecture.
+          </p>
+          <div class="tags">
+            <span class="tag">Laravel</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Broadcasting</span>
+          </div>
+          <a href="https://github.com/toureyann435-svg/App_Chat" class="project-link">Voir le projet →</a>
+        </div>
+      </article>
+
+      <!-- Rendez-vous médicaux -->
+      <article class="project-card reveal" data-cat="web">
+        <div class="project-thumb p3">🏥</div>
+        <div class="project-body">
+          <div class="project-cat">Application Web</div>
+          <h3>Plateforme de rendez-vous médicaux</h3>
+          <p>
+            Plateforme web de gestion des rendez-vous en ligne pour un cabinet
+            médical, modélisation MERISE et développement Laravel.
+          </p>
+          <div class="tags">
+            <span class="tag">Laravel</span>
+            <span class="tag">PHP</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">MERISE</span>
+          </div>
+          <a href="https://github.com/ALLOUAN/plateforme-rendez-vous-medicaux" class="project-link">Voir le projet →</a>
+        </div>
+      </article>
+
+      <!-- Projet gestion -->
+      <article class="project-card reveal d1" data-cat="gestion">
+        <div class="project-thumb p6">📋</div>
+        <div class="project-body">
+          <div class="project-cat">Gestion de projet</div>
+          <h3>Pilotage complet – Refonte d'une plateforme client</h3>
+          <p>
+            Cadrage, planification et suivi d'une refonte complète :
+            coordination de l'équipe, communication client et livraison
+            dans les délais.
+          </p>
+          <div class="tags">
+            <span class="tag">Gestion de projet</span>
+            <span class="tag">Agile</span>
+            <span class="tag">Cadrage</span>
+            <span class="tag">Suivi client</span>
+          </div>
+        </div>
+      </article>
+
     </div>
-  </article>
-
-  <!-- Projet MarketPro -->
-  <article class="project-card reveal d1" data-cat="web">
-    <div class="project-thumb p4">🛍️</div>
-    <div class="project-body">
-      <div class="project-cat">Application Web</div>
-      <h3>MarketPro – Plateforme E-commerce (Non-terminée)</h3>
-      <p>
-        Développement d'une plateforme e-commerce multi-vendeurs
-        permettant la gestion des boutiques, des abonnements,
-        des rôles utilisateurs et des fonctionnalités
-        d'administration.
-      </p>
-      <div class="tags">
-        <span class="tag">Laravel</span>
-        <span class="tag">PHP</span>
-        <span class="tag">MySQL</span>
-        <span class="tag">Bootstrap</span>
-      </div>
-      <a href="https://github.com/toureyann435-svg/MarketPro" class="project-link">Voir le projet →</a>
-    </div>
-  </article>
-
-  <!-- Projet WhatsApp -->
-  <article class="project-card reveal d2" data-cat="web">
-    <div class="project-thumb p2">💬</div>
-    <div class="project-body">
-      <div class="project-cat">Application Web</div>
-      <h3>App Chat API – Messagerie</h3>
-      <p>
-        Développement d'une application de messagerie avec
-        gestion des conversations, messages, contacts,
-        indicateurs de lecture et fonctionnalités de
-        communication entre utilisateurs.
-      </p>
-      <div class="tags">
-        <span class="tag">Laravel</span>
-        <span class="tag">MySQL</span>
-        <span class="tag">JavaScript</span>
-        <span class="tag">Broadcasting</span>
-      </div>
-      <a href="https://github.com/toureyann435-svg/App_Chat" class="project-link">Voir le projet →</a>
-    </div>
-  </article>
-
-  <!-- Projet rendez-vous médicaux -->
-  <article class="project-card reveal" data-cat="web">
-    <div class="project-thumb p3">🏥</div>
-    <div class="project-body">
-      <div class="project-cat">Application Web</div>
-      <h3>Plateforme de rendez-vous médicaux</h3>
-      <p>
-        Conception et réalisation d'une plateforme web
-        de gestion des rendez-vous en ligne pour
-        un cabinet médical, avec modélisation MERISE
-        et développement sous Laravel.
-      </p>
-      <div class="tags">
-        <span class="tag">Laravel</span>
-        <span class="tag">PHP</span>
-        <span class="tag">MySQL</span>
-        <span class="tag">MERISE</span>
-      </div>
-      <a href="https://github.com/ALLOUAN/plateforme-rendez-vous-medicaux" class="project-link">Voir le projet →</a>
-    </div>
-  </article>
-
-</div>
 
   </div>
 </section>
 
 
 <!-- ============================================================
-     4. MES SERVICES
+     5. SERVICES
      ============================================================ -->
-
 <section id="services">
   <div class="container">
 
     <div class="section-head reveal">
       <span class="section-label">Prestations</span>
-      <h2>Mes <span class="gradient-text">services</span></h2>
-      <p>Des solutions backend fiables pour développer, connecter et améliorer vos applications web.</p>
+      <h2>Nos <span class="gradient-text">services</span></h2>
+      <p>Développement, API, mobile et gestion de projet : nous couvrons tout le cycle de vie de votre projet.</p>
     </div>
 
     <div class="services-grid">
@@ -1355,9 +1502,9 @@ footer{
         <p>Développement de fonctionnalités serveur et d'applications web avec PHP et Laravel.</p>
         <ul class="service-list">
           <li>Développement Laravel</li>
-          <li>Gestion des utilisateurs & authentification</li>
-          <li>Gestion des rôles & permissions</li>
-          <li>Développement de fonctionnalités métier</li>
+          <li>Gestion des utilisateurs &amp; authentification</li>
+          <li>Gestion des rôles &amp; permissions</li>
+          <li>Fonctionnalités métier sur mesure</li>
         </ul>
       </div>
 
@@ -1366,41 +1513,64 @@ footer{
         <h3>Conception d'API REST</h3>
         <p>Création d'API permettant aux applications de communiquer et d'échanger des données.</p>
         <ul class="service-list">
-          <li>Création d'API avec Laravel</li>
-          <li>Authentification API avec Sanctum</li>
-          <li>Gestion des requêtes & réponses JSON</li>
+          <li>API avec Laravel</li>
+          <li>Authentification avec Sanctum</li>
+          <li>Requêtes &amp; réponses JSON</li>
           <li>Intégration d'API existantes</li>
         </ul>
       </div>
 
       <div class="service-card reveal d2">
+        <div class="service-icon">📱</div>
+        <h3>Développement Mobile</h3>
+        <p>Applications mobiles Android et iOS avec Flutter, fluides et prêtes pour la publication.</p>
+        <ul class="service-list">
+          <li>Flutter / Dart</li>
+          <li>UI responsive &amp; moderne</li>
+          <li>Intégration API REST</li>
+          <li>Publication Android &amp; iOS</li>
+        </ul>
+      </div>
+
+      <div class="service-card reveal">
         <div class="service-icon">🗄️</div>
         <h3>Bases de données</h3>
         <p>Conception et gestion de bases de données adaptées aux besoins des applications.</p>
         <ul class="service-list">
           <li>Conception de bases de données</li>
           <li>Modélisation MERISE</li>
-          <li>Gestion des relations SQL</li>
-          <li>MySQL & optimisation des requêtes</li>
+          <li>Relations SQL &amp; optimisation</li>
+          <li>MySQL</li>
         </ul>
       </div>
 
-      <div class="service-card reveal">
+      <div class="service-card reveal d1">
+        <div class="service-icon">📋</div>
+        <h3>Gestion de projet</h3>
+        <p>Pilotage complet de votre projet, de l'idée à la livraison, avec un référent dédié.</p>
+        <ul class="service-list">
+          <li>Cadrage &amp; cahier des charges</li>
+          <li>Planification &amp; suivi</li>
+          <li>Communication continue</li>
+          <li>Recette &amp; livraison</li>
+        </ul>
+      </div>
+
+      <div class="service-card reveal d2">
         <div class="service-icon">🛠️</div>
-        <h3>Maintenance & Support</h3>
+        <h3>Maintenance &amp; Support</h3>
         <p>Assistance technique pour corriger, maintenir et améliorer des applications existantes.</p>
         <ul class="service-list">
           <li>Correction de bugs</li>
           <li>Maintenance d'applications Laravel</li>
           <li>Amélioration de fonctionnalités</li>
-          <li>Assistance technique & débogage</li>
+          <li>Assistance &amp; débogage</li>
         </ul>
       </div>
 
     </div>
   </div>
 </section>
-
 
 
 <!-- ============================================================
@@ -1412,7 +1582,7 @@ footer{
     <div class="section-head reveal">
       <span class="section-label">Contact</span>
       <h2>Travaillons <span class="gradient-text">ensemble</span></h2>
-      <p>Un projet en tête ? Écrivez-moi et recevez une réponse sous 24 h.</p>
+      <p>Un projet en tête ? Écrivez-nous et recevez une réponse sous 24 h.</p>
     </div>
 
     <div class="contact-grid">
@@ -1421,13 +1591,13 @@ footer{
         <h3>Restons en contact</h3>
         <p>
           Que ce soit pour une application web, une API REST, une base de données
-          ou une demande de maintenance, ma boîte mail est toujours ouverte.
+          ou une demande de gestion de projet, notre boîte mail est toujours ouverte.
         </p>
 
         <div class="contact-items">
-          <a href="mailto:touredibonan1@gmail.com" class="contact-item">
+          <a href="mailto:contact@devteam.dev" class="contact-item">
             <span class="ic">✉️</span>
-            <span><small>Email</small><span>touredibonan1@gmail.com</span></span>
+            <span><small>Email</small><span>contact@devteam.dev</span></span>
           </a>
           <a href="tel:+2250778735534" class="contact-item">
             <span class="ic">📞</span>
@@ -1439,21 +1609,17 @@ footer{
           </div>
         </div>
 
-
-<div class="socials">
-  <a href="https://github.com/toureyann435-svg" class="social" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
-    <i class="fa-brands fa-github"></i>
-  </a>
-
-  <a href="https://linkedin.com/" class="social" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
-    <i class="fa-brands fa-linkedin-in"></i>
-  </a>
-
-  <a href="https://wa.me/2250778735534" class="social" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">
-    <i class="fa-brands fa-whatsapp"></i>
-  </a>
-</div>
-
+        <div class="socials">
+          <a href="https://github.com/toureyann435-svg" class="social" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://linkedin.com/" class="social" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="https://wa.me/2250778735534" class="social" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+        </div>
       </div>
 
       <form class="form-card reveal d1" id="contactForm" novalidate>
@@ -1473,8 +1639,10 @@ footer{
             <label for="type">Type de projet</label>
             <select id="type" name="type">
               <option value="Développement Backend">Développement Backend</option>
+              <option value="Développement Mobile">Développement Mobile</option>
               <option value="API REST">API REST</option>
               <option value="Base de données">Base de données</option>
+              <option value="Gestion de projet">Gestion de projet</option>
               <option value="Maintenance">Maintenance / Support</option>
               <option value="Autre">Autre</option>
             </select>
@@ -1504,7 +1672,7 @@ footer{
      ============================================================ -->
 <footer>
   <div class="container footer-inner">
-    <p>© <span id="year"></span> TOURE Salomon — Tous droits réservés.</p>
+    <p>© <span id="year"></span> DevTeam — Tous droits réservés.</p>
     <p>Conçu &amp; développé avec <span style="color:#ff6b9d">♥</span> en HTML, CSS &amp; JavaScript.</p>
   </div>
 </footer>
@@ -1514,28 +1682,25 @@ footer{
 
 <script>
 /* ============================================================
-   1. NAVIGATION — header, burger, liens actifs
+   1. NAVIGATION
    ============================================================ */
 const header = document.getElementById('header');
 const burger = document.getElementById('burger');
 const navLinks = document.getElementById('navLinks');
 const toTop = document.getElementById('toTop');
 
-// Header au scroll + bouton retour en haut
 window.addEventListener('scroll', () => {
   const y = window.scrollY;
   header.classList.toggle('scrolled', y > 40);
   toTop.classList.toggle('show', y > 500);
 });
 
-// Menu mobile
 burger.addEventListener('click', () => {
   burger.classList.toggle('open');
   navLinks.classList.toggle('open');
   document.body.style.overflow = navLinks.classList.contains('open') ? 'hidden' : '';
 });
 
-// Fermer le menu au clic sur un lien
 navLinks.querySelectorAll('a').forEach(link => {
   link.addEventListener('click', () => {
     burger.classList.remove('open');
@@ -1544,12 +1709,10 @@ navLinks.querySelectorAll('a').forEach(link => {
   });
 });
 
-// Retour en haut
 toTop.addEventListener('click', () => {
   window.scrollTo({ top: 0, behavior: 'smooth' });
 });
 
-// Lien actif selon la section visible
 const sections = document.querySelectorAll('section[id]');
 const menuLinks = navLinks.querySelectorAll('a:not(.nav-cta)');
 
@@ -1568,16 +1731,16 @@ sections.forEach(s => navObserver.observe(s));
 
 
 /* ============================================================
-   2. EFFET MACHINE À ÉCRIRE (Hero)
+   2. MACHINE À ÉCRIRE (Hero)
    ============================================================ */
 const typedEl = document.getElementById('typed');
 
 const words = [
-  'Développeur Backend Laravel',
-  'Développeur PHP',
-  'Concepteur d\'API REST',
-  'Développeur d\'applications web',
-  'Développeur mobile Flutter'
+  'une équipe de développeurs passionnés',
+  'des concepteurs d\'API REST',
+  'des développeurs Laravel & PHP',
+  'des développeurs mobiles Flutter',
+  'des gestionnaires de projets numériques'
 ];
 
 let wIndex = 0, cIndex = 0, deleting = false;
@@ -1605,7 +1768,7 @@ typeLoop();
 
 
 /* ============================================================
-   3. APPARITION AU SCROLL + BARRES DE COMPÉTENCES + COMPTEURS
+   3. REVEAL + BARRES + COMPTEURS
    ============================================================ */
 const revealObserver = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
@@ -1616,12 +1779,8 @@ const revealObserver = new IntersectionObserver((entries) => {
   });
 }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
 
-function observeReveals() {
-  document.querySelectorAll('.reveal:not(.visible)').forEach(el => revealObserver.observe(el));
-}
-observeReveals();
+document.querySelectorAll('.reveal:not(.visible)').forEach(el => revealObserver.observe(el));
 
-// Barres de compétences
 const skillObserver = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
@@ -1634,20 +1793,19 @@ const skillObserver = new IntersectionObserver((entries) => {
 
 document.querySelectorAll('.skill-fill').forEach(bar => skillObserver.observe(bar));
 
-// Compteurs animés
 const counterObserver = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (!entry.isIntersecting) return;
     const el = entry.target;
     const target = parseInt(el.dataset.count, 10);
+    const suffix = el.dataset.suffix || '';
     const duration = 1600;
     const start = performance.now();
 
     function update(now) {
       const progress = Math.min((now - start) / duration, 1);
-      // easeOutCubic
       const eased = 1 - Math.pow(1 - progress, 3);
-      el.textContent = Math.floor(eased * target) + (progress === 1 ? '+' : '');
+      el.textContent = Math.floor(eased * target) + suffix;
       if (progress < 1) requestAnimationFrame(update);
     }
     requestAnimationFrame(update);
@@ -1659,7 +1817,7 @@ document.querySelectorAll('[data-count]').forEach(el => counterObserver.observe(
 
 
 /* ============================================================
-   4. FILTRES DES PROJETS
+   4. FILTRES PROJETS
    ============================================================ */
 const filterBtns = document.querySelectorAll('.filter-btn');
 const projectCards = document.querySelectorAll('.project-card');
@@ -1676,7 +1834,6 @@ filterBtns.forEach(btn => {
       const match = filter === 'all' || cats.includes(filter);
       card.classList.toggle('hide', !match);
 
-      // Relance l'animation d'apparition
       if (match) {
         card.style.animation = 'none';
         void card.offsetWidth;
@@ -1688,7 +1845,7 @@ filterBtns.forEach(btn => {
 
 
 /* ============================================================
-   6. FORMULAIRE DE CONTACT
+   5. FORMULAIRE CONTACT
    ============================================================ */
 const contactForm = document.getElementById('contactForm');
 const formMsg = document.getElementById('formMsg');
@@ -1719,12 +1876,12 @@ contactForm.addEventListener('submit', (e) => {
     return;
   }
 
-  // Simulation d'envoi (à remplacer par un fetch vers votre backend / Formspree)
+  // TODO : remplacer par un fetch vers ton backend Laravel
   formMsg.className = 'form-msg ok';
   formMsg.style.background = 'rgba(46,204,113,.12)';
   formMsg.style.borderColor = 'rgba(46,204,113,.35)';
   formMsg.style.color = '#2ecc71';
-  formMsg.textContent = `✅ Merci ${nom} ! Votre message a bien été envoyé. Je vous réponds sous 24 h.`;
+  formMsg.textContent = `✅ Merci ${nom} ! Votre message a bien été envoyé. Nous vous répondons sous 24 h.`;
 
   contactForm.reset();
 
@@ -1736,7 +1893,7 @@ contactForm.addEventListener('submit', (e) => {
 
 
 /* ============================================================
-   7. ANNÉE DYNAMIQUE DANS LE FOOTER
+   6. ANNÉE FOOTER
    ============================================================ */
 document.getElementById('year').textContent = new Date().getFullYear();
 </script>
