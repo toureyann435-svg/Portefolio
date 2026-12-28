@@ -78,7 +78,7 @@
           Voir nos projets
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </a>
-        <a href="#contact" class="btn btn-ghost">Demander un devis</a>
+        <a href="{{ route('demande_devis') }}" class="btn btn-ghost">Demander un devis</a>
       </div>
 
       <div class="hero-stats reveal d4">

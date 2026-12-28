@@ -18,4 +18,8 @@ class AccueilController extends Controller
     public function index_portfolio(){
         return view('portefolio');
     }
+
+    public function demande_devis(){
+        return view('demande_projet');
+    }
 }

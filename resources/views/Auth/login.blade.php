@@ -340,7 +340,7 @@ body.auth-body{
     <div class="auth-divider">ou</div>
 
     <div class="auth-socials">
-      <button type="button" class="auth-social-btn">
+      <button type="submit" class="auth-social-btn">
         <i class="fa-brands fa-google"></i>
         Google
       </button>
